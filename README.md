@@ -1,16 +1,22 @@
-## Hi there 👋
+## My Profile
 
-<!--
-**piratesboys/piratesboys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Programming Languages
+- Python
+- C++
+- Rust
+- JavaScript
+- HTML / CSS
 
-Here are some ideas to get you started:
+### IDEs & Editors
+- Visual Studio Code
+- VSCodium
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Operating Systems
+- Windows
+- Linux
+
+### Project
+- [Cosmos](https://github.com/piratesboys/universe)
+- [VoidFish](https://github.com/piratesboys/VoidFish)
+- [Cosmos](https://github.com/piratesboys/cosmos)
+  
